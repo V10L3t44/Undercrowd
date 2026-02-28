@@ -1,0 +1,15 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objetos","order":3,"path":"folders/Objetos.yy",},
+    {"name":"Sprite","order":2,"path":"folders/Sprite.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"OpoissonRt","order":1,"path":"objects/OpoissonRt/OpoissonRt.yy",},
+    {"name":"Malvado","order":7,"path":"sprites/Malvado/Malvado.yy",},
+    {"name":"SpoissonLt","order":3,"path":"sprites/SpoissonLt/SpoissonLt.yy",},
+    {"name":"SpoissonRt","order":2,"path":"sprites/SpoissonRt/SpoissonRt.yy",},
+    {"name":"StextoI","order":4,"path":"sprites/StextoI/StextoI.yy",},
+    {"name":"StextoIN","order":5,"path":"sprites/StextoIN/StextoIN.yy",},
+    {"name":"StextoIN2","order":6,"path":"sprites/StextoIN2/StextoIN2.yy",},
+  ],
+}
